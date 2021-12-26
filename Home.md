@@ -23,7 +23,7 @@ To examine our implementation in this project we had to run and compare our resu
 3. TSP.
 
 ## Behind the testing process:
-We loaded six different graphs in Json format for the data directory and testes these three functions on all the graphs. 
+We loaded six different graphs in JSON format for the data directory and testes these three functions on all the graphs. 
 
 ## Results Table: 
 
@@ -47,7 +47,7 @@ We loaded six different graphs in Json format for the data directory and testes 
 
 ## Data analysis:
 
-In total, we can see that java is giving us better results over python.
+In total, we can see that java is giving us better results than python.
 
 ## Testes on : 
 * HP PROBOOK
