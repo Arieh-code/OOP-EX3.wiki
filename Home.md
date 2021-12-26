@@ -1,6 +1,7 @@
 ## Welcome to the OOP-EX3 wiki!
 <br />
-![python logo](https://library.kissclipart.com/20180927/xvw/kissclipart-python-language-clipart-logo-python-brand-36a28c16ef6d7dcd.jpg)
+
+![python icon](https://user-images.githubusercontent.com/68643157/147404598-99b5a950-be2c-4879-bf46-d88308df9558.png)
 
 ## This wiki includes five parts:
 1. Home - Here you can read about the performance of this project compared to the other project 
@@ -12,7 +13,8 @@
 
 ## Performance Comparison
 <br />
-![perfromance](https://cdn-icons-png.flaticon.com/512/939/939354.png)
+
+![perfromance](https://user-images.githubusercontent.com/68643157/147404612-67c5e53a-9d76-4f3e-a24e-2b86d8535ac4.png)
 
 To examine our implementation in this project we had to run and compare our results with our other project done on java:
 
