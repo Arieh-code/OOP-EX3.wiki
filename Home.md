@@ -6,10 +6,9 @@
 ## This wiki includes five parts:
 1. Home - Here you can read about the performance of this project compared to the other project 
 2. Gnode - There you can read about the Node class
-3. Edge - There you can read about the Edge class  
-4. DiGraph - there you can read about the Digraph class
-5. GraphAlgo - There you can read about the GraphAlgo class
-6. How To Run - There you can read about how to run the project on your computer
+3. DiGraph - there you can read about the Digraph class
+4. GraphAlgo - There you can read about the GraphAlgo class
+5. How To Run - There you can read about how to run the project on your computer
 
 ## Performance Comparison
 <br />
@@ -48,7 +47,7 @@ We loaded six different graphs in Json format for the data directory and testes 
 
 ## Data analysis:
 
-In total we can see that java is giving us better results over python.
+In total, we can see that java is giving us better results over python.
 
 ## Testes on : 
 * HP PROBOOK
