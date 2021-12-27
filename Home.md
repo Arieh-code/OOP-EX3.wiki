@@ -44,6 +44,16 @@ We loaded five different graphs in JSON format for the data directory and testes
 |G3|TSP|6|0.02|
 |1000Nodes|TSP|0.032| -|
 |10000Nodes|TSP|-|-|
+|G1|load|-|0.0179|
+|G2|load|-|0.0009|
+|G3|load|-|0.0009|
+|1000Nodes|load|-| 0.0399|
+|10000Nodes|load|-|0.43583|
+|G1|save|-|0.0009|
+|G2|save|0.6|0.00199|
+|G3|save|6|0.00299|
+|1000Nodes|save|0.032|1.71736|
+|10000Nodes|save|-|-|
 
 ## Data analysis:
 
